@@ -1,0 +1,9 @@
+{
+  "name": "我的清单",
+  "version": "20261004-purple1",
+  "tool": "built-in image_gen",
+  "approvedVariant": "A - blue-purple abstract folded ribbon",
+  "prompt": "Preserve the approved cobalt left wing, violet right wing and pale lavender central fold; extract a square, opaque, full-bleed midnight indigo app icon with no text, mockup surround, outer rounded corners or external shadow. Keep the entire mark within the maskable safe area.",
+  "master": "app-icon-purple-master.png",
+  "packaging": "powershell -File scripts/build-icons.ps1; resample only to 192, 512 and 180 pixel PNGs"
+}
